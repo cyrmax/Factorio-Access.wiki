@@ -22,7 +22,7 @@
 
 [Mod Main Page, now outdated](https://github.com/Crimso777/Factorio-Access/)
 
-[Глава 1: Основы игры](/chapter-1-ru.md)
+[Глава 1: Основы игры](./chapter-1-ru.md)
 
 [Chapter 2 - Resources and mining](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-2-%E2%80%90-Resources-and-mining)
 
